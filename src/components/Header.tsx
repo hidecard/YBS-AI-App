@@ -5,10 +5,10 @@ import { useState, useEffect } from "react";
 import { Menu, X, Download, Globe } from "lucide-react";
 
 const navigation = [
-  { name: "Features", href: "#features" },
-  { name: "Screenshots", href: "#screenshots" },
-  { name: "Community", href: "#community" },
-  { name: "Download", href: "#download" },
+  { name: "Features", href: "/features" },
+  { name: "Screenshots", href: "/screenshots" },
+  { name: "Community", href: "/community" },
+  { name: "Download", href: "/download" },
 ];
 
 export default function Header() {

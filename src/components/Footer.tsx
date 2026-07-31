@@ -1,4 +1,5 @@
 import { Download, Mail, MapPin, Globe, Shield, Smartphone } from "lucide-react";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -27,24 +28,24 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Quick Links</h3>
             <ul className="space-y-3 text-sm">
               <li>
-                <a href="#features" className="text-dark-400 hover:text-primary-400 transition-colors">
+                <Link href="/features" className="text-dark-400 hover:text-primary-400 transition-colors">
                   Features
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#screenshots" className="text-dark-400 hover:text-primary-400 transition-colors">
+                <Link href="/screenshots" className="text-dark-400 hover:text-primary-400 transition-colors">
                   Screenshots
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#community" className="text-dark-400 hover:text-primary-400 transition-colors">
+                <Link href="/community" className="text-dark-400 hover:text-primary-400 transition-colors">
                   Community
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#download" className="text-dark-400 hover:text-primary-400 transition-colors">
+                <Link href="/download" className="text-dark-400 hover:text-primary-400 transition-colors">
                   Download
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
